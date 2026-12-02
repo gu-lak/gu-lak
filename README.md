@@ -1,10 +1,9 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Igor Eduardo Gulak — desenvolvedor de software na Beeletronic" width="100%" />
+  <img src="assets/banner.svg" alt="Beeletronic" width="100%" />
   <br /><br />
-  <img src="assets/abelha.svg" alt="" width="52" />
-  <h1>Igor Eduardo Gulak</h1>
+  <h1>Beeletronic</h1>
   <p>
-    <strong>Desenvolvedor de software · Beeletronic</strong><br />
+    <strong>Desenvolvedor de software</strong><br />
     Cafelândia, PR · Brasil
   </p>
   <p>
@@ -44,10 +43,10 @@ A Beeletronic é o projeto onde desenvolvo a interface e o front-end. O foco é 
 | --- | --- | --- |
 | Atual | **Beeletronic** | Desenvolvedor de software |
 | Anterior | Mangangaba | Desenvolvedor de software |
-| 2022 | AKT Software | Desenvolvedor back-end |
+| 2022 | AKT Software | Customer Success |
 | 2021–2022 | Muffato | Help desk |
 
-Formação: Ciência da Computação, UTFPR (2018).
+Formação: Escola de Programação @mais1code (2021–2022).
 
 ### Identidade
 
@@ -78,10 +77,10 @@ Beeletronic es el proyecto donde desarrollo la interfaz y el front-end. El foco 
 | --- | --- | --- |
 | Actual | **Beeletronic** | Desarrollador de software |
 | Anterior | Mangangaba | Desarrollador de software |
-| 2022 | AKT Software | Desarrollador back-end |
+| 2022 | AKT Software | Customer Success |
 | 2021–2022 | Muffato | Help desk |
 
-Formación: Ciencias de la Computación, UTFPR (2018).
+Formación: Escuela de Programación @mais1code (2021–2022).
 
 ### Identidad
 
@@ -112,10 +111,10 @@ Beeletronic is the project where I develop the interface and front-end. The focu
 | --- | --- | --- |
 | Current | **Beeletronic** | Software developer |
 | Previous | Mangangaba | Software developer |
-| 2022 | AKT Software | Back-end developer |
+| 2022 | AKT Software | Customer Success |
 | 2021–2022 | Muffato | Help desk |
 
-Education: Computer Science, UTFPR (2018).
+Education: Programming School @mais1code (2021–2022).
 
 ### Identity
 
