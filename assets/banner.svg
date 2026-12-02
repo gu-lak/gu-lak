@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Igor Eduardo Gulak, desenvolvedor de software na Beeletronic">
+  <defs>
+    <pattern id="honeycomb" width="56" height="64" patternUnits="userSpaceOnUse">
+      <path d="M28 0 L56 16 L56 48 L28 64 L0 48 L0 16 Z" fill="none" stroke="#26262a" stroke-width="1" />
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0a0b" />
+      <stop offset="0.62" stop-color="#0a0a0b" stop-opacity="0.92" />
+      <stop offset="1" stop-color="#0a0a0b" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="#0a0a0b" />
+  <rect width="1200" height="300" fill="url(#honeycomb)" opacity="0.55" />
+  <rect width="1200" height="300" fill="url(#fade)" />
+
+  <rect x="64" y="72" width="6" height="156" fill="#fedd24" />
+
+  <text x="100" y="122" fill="#edeae4" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="-2">Igor Eduardo Gulak</text>
+  <text x="100" y="168" fill="#fedd24" font-family="ui-monospace, 'Cascadia Code', 'Segoe UI Mono', monospace" font-size="15" letter-spacing="4">DESENVOLVEDOR DE SOFTWARE · BEELETRONIC</text>
+  <text x="100" y="212" fill="#98958f" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="17">Front-end · React · TypeScript · Vite · Bun</text>
+
+  <g transform="translate(1034 150)" fill="none" stroke="#fedd24" stroke-width="2">
+    <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" />
+    <circle cx="0" cy="0" r="13" fill="#fedd24" stroke="none" />
+    <path d="M-14 -8 C-38 -34 -64 -20 -50 2" />
+    <path d="M14 -8 C38 -34 64 -20 50 2" />
+    <path d="M-22 10 H22 M-16 20 H16" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <text x="1136" y="270" text-anchor="end" fill="#98958f" font-family="ui-monospace, monospace" font-size="11" letter-spacing="3">BEE / 2026</text>
+</svg>
